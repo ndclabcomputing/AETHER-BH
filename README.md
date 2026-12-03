@@ -10,6 +10,8 @@
 ![CUDA](https://img.shields.io/badge/CUDA-GPU%20Accelerated-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)
+[![DOI](https://zenodo.org/badge/github/1482435853.svg)](https://doi.org/10.5281/zenodo.24792130)
+
 
 </div>
 
