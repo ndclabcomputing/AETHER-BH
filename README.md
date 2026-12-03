@@ -120,7 +120,8 @@ If you use **AETHER-BH** or its methodology in your research, please cite:
   year         = {2026},
   publisher    = {Nonlinear Dynamics \& Computing Lab (NDC Lab)},
   version      = {v2.1},
-  url          = {https://github.com/<your-org>/aether-bh}
+  url          = {https://github.com/<your-org>/aether-bh},
+  doi          = {10.5281/zenodo.24792131}
 }
 ```
 
